@@ -1,10 +1,3 @@
 # Notes by subjects
-* [Angular](/angular)
-* [APIs](/APIs)
-* [django](/django)
-* [docker](/docker)
-  * [Persistent Data](/docker/persistentData)
-  * [Images](/docker/images)
-* [git](/git)
-* [ionic](/ionic)
-* [vagrant](/vagrant)
+* [Docker](/Docker)
+
