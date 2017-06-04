@@ -75,7 +75,14 @@ Returns the JSON metadata about the image
 * **CMD**
   * Default command run on container launch
   * Example format: ["nginx", "-g", "daemon off;]
-  
+* **WORKDIR**
+  * Change working directory
+  * Preferred to "Run cd /some/path"
+
 ## Build image
 `docker image build -t {tag} {build_directory}`
-> use a point in the build_directory to build the image in the current path
+> Use a point in the build_directory to build the image in the current path
+> Keep the things that change the most at the end of the docker file. This will ensure that each layer is taken from the cache, because after a change in a layer is detected, all the layers after that have to be built again
+
+## Inheritance
+When defining a FROM image in a docker file we inherit everything (except ENV's)
