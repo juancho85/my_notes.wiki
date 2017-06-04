@@ -26,7 +26,7 @@ Special location outside of the containers UFS (Union File System). Preserved af
 
 As an example: https://github.com/juancho85/udemy-docker-mastery/tree/master/dockerfile-sample-2
 `docker container run -d --name nginx -p 80:80 -v $(pwd):/usr/share/nginx/html nginx`
-> $(pwd) won't work for windows. ($pwd -replace "D:", "//d" -replace "\\", "/") is not working either
+> $(pwd) won't work for Windows. Use ${pwd} on Powershell and %cd% on cmd
 
 The html folder is shared between host and container and changes done in the host are immediately taken into accout!
 
