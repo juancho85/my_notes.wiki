@@ -1,3 +1,3 @@
 # Notes by subjects
-* [Docker](/my_notes/wiki/Docker)
+* [Docker](/wiki/Docker)
 
