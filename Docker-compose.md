@@ -25,8 +25,11 @@
 * Will build images with `docker-compose up` if not found in cache
 * Also rebuild with `docker-compose build`
 * Note how we specify a Dockerfile. If and image is specified, the image created will have that name
-`services:
+
+```yaml
+services:
   proxy:
     build:
       context: .
-      dockerfile: nginx.Dockerfile`
+      dockerfile: nginx.Dockerfile
+```
