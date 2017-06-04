@@ -6,3 +6,6 @@
 * Containers
 * Networks
 * Volumes
+
+### CLI tool dcoker-compose
+Used for local dev/test automation
