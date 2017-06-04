@@ -24,13 +24,13 @@ Special location outside of the containers UFS (Union File System). Preserved af
   * `run -v /my/dir:/path/container (mac/linux)`
   * `run -v //d/my/dir:/path/container (Windows)`
 
-As an example: https://github.com/juancho85/udemy-docker-mastery/tree/master/dockerfile-sample-2
+As an [example](https://github.com/juancho85/udemy-docker-mastery/tree/master/dockerfile-sample-2): 
 `docker container run -d --name nginx -p 80:80 -v $(pwd):/usr/share/nginx/html nginx`
 > $(pwd) won't work for Windows. Use ${pwd} on Powershell and %cd% on cmd
 
 The html folder is shared between host and container and changes done in the host are immediately taken into accout!
 
-Another cool example: Static site generator with Jekyll:
-https://hub.docker.com/r/bretfisher/jekyll-serve/
-https://github.com/juancho85/udemy-docker-mastery/tree/master/bindmount-sample-1
+Another cool example: [Static site generator with Jekyll](https://hub.docker.com/r/bretfisher/jekyll-serve/
+https://github.com/juancho85/udemy-docker-mastery/tree/master/bindmount-sample-1):
+
 `docker container run -p 80:4000 -v $(pwd):/site bretfisher/jekyll-server`
